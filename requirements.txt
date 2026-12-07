@@ -1,0 +1,35 @@
+# Core (torch is installed separately from the CUDA wheel index in scripts/01_setup.bat)
+transformers>=4.46,<5
+accelerate>=0.34
+diffusers>=0.31
+sentence-transformers>=3.0
+huggingface_hub>=0.25
+datasets>=2.20
+safetensors
+sentencepiece
+protobuf
+tokenizers
+# Retrieval
+rank_bm25
+faiss-cpu
+# Evaluation / statistics
+numpy
+scipy
+pandas
+statsmodels
+scikit-learn
+rouge-score
+bert-score
+jiwer
+textstat
+# Media
+soundfile
+Pillow
+imageio
+imageio-ffmpeg
+# Utilities / plotting
+matplotlib
+tqdm
+pyyaml
+psutil
+nvidia-ml-py
